@@ -1,0 +1,8 @@
+failure_type_indexed,failure_type,0.0,1.0,2.0,3.0,4.0,5.0,6.0
+0.0,No Failure,8462,2107,1574,1895,1820,1968,1935
+1.0,Pressure Failure,21,16,1,1,4,2,1
+2.0,Bearing Failure,27,1,8,3,5,2,0
+3.0,Mechanical Failure,15,8,2,7,5,7,0
+4.0,Motor Failure,18,1,1,2,6,8,6
+5.0,Electrical Failure,11,2,3,4,3,5,8
+6.0,Overheating,21,0,0,3,1,2,10

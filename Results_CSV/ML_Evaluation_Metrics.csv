@@ -1,0 +1,5 @@
+Metric,Score
+Accuracy,42.54%
+Weighted F1-Score,58.99%
+Weighted Precision,97.45%
+Weighted Recall,42.54%
